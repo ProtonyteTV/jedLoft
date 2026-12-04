@@ -1,5 +1,5 @@
 {
-  "version": "25.0.3",
-  "changelog": "This update provides important fixes and its recommended for all users.",
+  "version": "27.1",
+  "changelog": "What's new in 27.0\n\nNew look\n• Redesigned Settings, App Theme, Accent Color, About, Developers and Privacy Policy screens\n• New animated welcome screen\n\nFixes\n• Best Bird efficiency score now ranks consistent birds highest (needs 2+ valid flights)\n• Flights must arrive after release; invalid durations are ignored in stats\n• Deleting a flight from a bird's list now removes the correct flight\n• Egg hatch dates are saved correctly; cancelling a new young bird reverts the egg\n• Deleting a pigeon no longer leaves broken parent or egg links\n• Duplicate ring IDs are blocked, and duplicate pairings show a warning\n• Fixed crashes after deleting pigeons or eggs\n• Fixed the status picker in Edit Pigeon\n• Fixed the accent color selection and the Reminders toggles\n• Fixed location requests and the Software Update screen's loading and error states\n• Fixed pedigree chart line alignment\n• Breeding pair edits now save immediately\n• Backups from older versions import correctly, and unreadable data is no longer overwritten\n\nRecommended for all users.",
   "url": "https://github.com/ProtonyteTV/jedLoft/releases"
 }
