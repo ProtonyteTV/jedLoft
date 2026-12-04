@@ -1,4 +1,4 @@
-# jedLoft 🐦
+# jedLoft
 
 **A simple and private loft manager for pigeon fanciers.**
 
